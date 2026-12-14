@@ -1,0 +1,89 @@
+.crew { display: grid; gap: 18px; }
+.crew-panel { padding: 22px; }
+.crew-panel h3 { margin-bottom: 14px; }
+.crew-panel > p + p { margin-top: 12px; }
+.crew-panel > .button { margin-top: 14px; }
+.crew-tools { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+.crew-tools label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.crew select, .crew input:not([type="checkbox"]), .crew textarea {
+  padding: 9px 11px; max-width: 100%; color: inherit; background: #fff;
+  border: 1px solid #dce3d1; border-radius: 5px;
+}
+.crew-board { display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.crew-column { padding: 12px; background: #edf0e7; border-radius: 8px; }
+.crew-column h3 { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 12px; }
+.crew-column h3 span { color: #687a5c; }
+.crew-task { display: grid; gap: 8px; background: #fff; border: 1px solid #dee5d7; border-radius: 6px; padding: 12px; margin-bottom: 8px; min-width: 0; }
+.crew-task-link { display: grid; gap: 6px; padding: 0; text-align: left; overflow-wrap: anywhere; }
+.crew-task-link small, .crew-task-link span { color: #657460; }
+.crew-meter { display: flex; align-items: center; gap: 8px; }
+.crew progress { width: 100%; min-width: 0; accent-color: #6e8361; }
+.crew-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.crew-metrics strong { display: block; font-size: clamp(22px, 3vw, 38px); margin-bottom: 6px; }
+.crew-analytics-row { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(60px, 2fr) 45px auto; align-items: center; gap: 10px; margin-top: 12px; }
+.crew-need { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid #e6eadf; }
+.crew-need label { display: flex; align-items: center; gap: 8px; }
+.crew-panel > form { margin-bottom: 18px; }
+.crew-messages { display: grid; align-content: start; gap: 12px; max-height: 55dvh; min-height: 150px; overflow: auto; margin-bottom: 14px; }
+.crew-messages article { padding: 10px 12px; background: #f3f5ef; border-radius: 5px; }
+.crew-messages time { font-size: 12px; color: #657460; }
+.crew-messages article p { margin-top: 4px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.crew-compose textarea { flex: 1 1 220px; resize: vertical; }
+.crew-notice { padding: 12px 16px; border-left: 3px solid #8b9b74; background: #edf0e7; line-height: 1.6; }
+.crew-scope-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.crew-scope-grid small { color: #69765f; letter-spacing: .08em; font-size: 10px; }
+.crew-scope-grid h3 { margin-top: 10px; }
+.crew-scope-grid p { line-height: 1.7; }
+.crew-scope-count { display: inline-block; margin-top: 16px; color: #64785b; }
+.crew-task-tags { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px; font-size: 11px; }
+.crew-priority { padding: 3px 7px; border-radius: 4px; background: #edf0e7; color: #58664e; }
+.crew-priority.high { background: #f7e7df; color: #984a32; }
+.crew-priority.low { background: #edf0f1; color: #5f6c73; }
+.crew-late { color: #a2503d; }
+.crew-task.is-overdue { border-left: 3px solid #bd7b60; }
+.crew-next { font-size: 12px; justify-content: center; }
+.crew-table-wrap { overflow-x: auto; }
+.crew-table { width: 100%; border-collapse: collapse; }
+.crew-table th, .crew-table td { text-align: left; padding: 12px; border-bottom: 1px solid #e0e5da; white-space: nowrap; }
+.crew-table th { font-size: 12px; color: #657460; }
+.crew-alert-link { display: block; padding: 10px 0; text-align: left; line-height: 1.5; color: #975b47; }
+.crew-section-tools { margin-bottom: 14px; }
+.crew-section-tools h3 { margin: 0 auto 0 0; }
+.crew-need-group { margin-top: 24px; }
+.crew-need-group h4 { font-size: 13px; color: #657460; }
+.crew-need.is-overdue { color: #975b47; }
+.crew-need input[type="checkbox"] { width: 20px; height: 20px; accent-color: #748565; }
+.crew-messages article.is-mine { background: #e8eddf; border-left: 3px solid #879975; }
+.task-description { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.7; padding: 12px 0; }
+.crew-mobile-nav { display: none; }
+.crew-install { position: fixed; z-index: 100; bottom: 90px; left: 14px; right: 14px; padding: 22px; box-shadow: 0 12px 60px #232c2926; max-width: 520px; margin: auto; }
+.crew-install h3 { margin-bottom: 14px; padding-right: 25px; }
+.crew-install p { line-height: 1.6; margin-top: 10px; }
+.crew-install-close { position: absolute; right: 14px; top: 14px; }
+@media (max-width: 760px) {
+  .app .sidebar { z-index: 60; }
+  .app .mobile-overlay { z-index: 55; }
+  .crew-scope-grid { grid-template-columns: 1fr; }
+  .crew-mobile-nav { position: fixed; z-index: 45; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-around; padding: 8px 4px calc(8px + env(safe-area-inset-bottom)); background: #232c29; color: #c0c9b5; border-top: 1px solid #485448; }
+  .crew-mobile-nav button { display: grid; justify-items: center; gap: 5px; font-size: 10px; padding: 5px 8px; min-width: 44px; min-height: 44px; color: inherit; }
+  .crew-mobile-nav button[aria-current="page"] { color: #fff; background: #394738; border-radius: 7px; }
+  .sidebar:not(.visible) { visibility: hidden; }
+  .sidebar.visible { visibility: visible; }
+  main { padding-bottom: 85px; }
+  .app .toast { bottom: 90px; }
+  .crew-tools > label { flex: 1 1 150px; }
+  .crew-tools input:not([type="checkbox"]), .crew-tools select { width: 100%; }
+}
+@media (prefers-reduced-motion: no-preference) { .crew-task, .crew-scope-grid article { animation: crew-appear .25s ease-out both; } }
+@keyframes crew-appear { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.sidebar nav { overflow-y: auto; min-height: 0; }
+@media (max-height: 850px) { .sidebar .side-note { display: none; } }
+@media (max-width: 1150px) { .crew-board, .crew-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) {
+  .crew-board { grid-template-columns: 1fr; }
+  .crew-panel { padding: 15px; }
+  .crew-tools input, .crew-tools select, .crew-tools textarea { font-size: 16px; }
+  .crew-tools button, .crew-task select, .crew-task-link { min-height: 44px; }
+  .crew-analytics-row { grid-template-columns: minmax(90px, 1fr) minmax(38px, 1fr) 38px; }
+  .crew-analytics-row small { grid-column: 1 / -1; }
+}

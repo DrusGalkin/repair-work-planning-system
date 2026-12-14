@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+*.exe
+*.log
+playwright-report/
+test-results/
+android/build/
+android/assets/
+android/res/drawable/icon.png
+.presentation-build/
+
+# Local document generation and academic deliverables
+.*-build/
+.chapter-revision/
+/Курсовая/
+/Лабораторные работы ГОСТ 7.32/
+/Лабораторные AS-IS TO-BE/
+/УИС 06–12/
+/*.zip
+
+# Credentials and signing keys
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.key
+*.idsig

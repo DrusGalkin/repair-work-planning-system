@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "КОНТУР",
+  "short_name": "КОНТУР",
+  "lang": "ru",
+  "start_url": "/?view=board",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f5ef",
+  "theme_color": "#232c29",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
